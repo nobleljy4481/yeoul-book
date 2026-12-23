@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>여울이, 데이터로 세상을 읽다</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage">
+  <div id="book">
+    <div id="slotL" class="slot"></div>
+    <div id="slotR" class="slot"></div>
+    <div id="flipper"><div class="face front"></div><div class="face back"></div></div>
+  </div>
+</div>
+<button id="prev" class="nav" aria-label="이전 쪽">&#8249;</button>
+<button id="next" class="nav" aria-label="다음 쪽">&#8250;</button>
+<div id="zoom">
+  <button id="zout" aria-label="축소">&minus;</button>
+  <button id="zreset" aria-label="원래 크기">1:1</button>
+  <button id="zin" aria-label="확대">+</button>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
